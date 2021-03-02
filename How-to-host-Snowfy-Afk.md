@@ -10,4 +10,7 @@ Then,
 - Rename it like `<user>.github.io` (replace `<user>` with your user name)
 - After that edit setting page like this,
 <a href="https://t.me/TheTeamTC"> <img src="https://telegra.ph/file/97aae4094fc543f105d73.png"/></a>
-- Then you're Done!
+- Then click on save
+- Now you're Done!
+
+**Don't add Readme.md to your Repo**
