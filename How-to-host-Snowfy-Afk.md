@@ -1,7 +1,7 @@
 Before you host make sure that you,
 
 - Give a Star to this [Repo](https://github.com/TeamTC/Snowfy-Afk-Theme)
-- Forked this Repo
+- Forked [Snowfy Host Ready Repo](https://github.com/Hirusha-H/Hirusha-H.github.io)
 - And you are edited this as you want!
 
 Then,
