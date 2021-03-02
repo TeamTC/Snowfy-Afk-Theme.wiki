@@ -1,9 +1,9 @@
 # Welcome to the Snowfy-Afk-Theme wiki!
 
-# What is Snowfy Afk Theme?
+## What is Snowfy Afk Theme?
 Snowfy Afk Theme is Modern , Beautiful landing page theme which is designed by Easy tutorials and Edited by Hirusha-H!
 
-# Languages used,
+## Languages used,
 <p align="center">
   <a href="https://github.com/TeamTC/Snowfy-Afk-Theme"><img src="https://img.shields.io/badge/Snowfy-Made%20with-aqua?style=for-the-badge&logo=appveyor"/></a>
 </p>
