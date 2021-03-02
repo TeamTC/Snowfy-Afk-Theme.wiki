@@ -8,5 +8,6 @@ Then,
 
 - Go to settings for your forked Repo
 - Rename it like `<user>.github.io` (replace `<user>` with your user name)
-- After that you'll see some thing like this,
+- After that edit setting page like this,
 <a href="https://t.me/TheTeamTC"> <img src="https://telegra.ph/file/97aae4094fc543f105d73.png"/></a>
+- Then you're Done!
